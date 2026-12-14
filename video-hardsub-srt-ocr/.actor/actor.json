@@ -1,0 +1,38 @@
+{
+  "actorSpecification": 1,
+  "name": "video-hardsub-srt-ocr",
+  "title": "Video Hardsub SRT OCR Extractor",
+  "description": "Extract burned-in hardcoded subtitles from MP4, Douyin, TikTok, and short-form videos into clean SRT files using Vietnamese, Chinese, and English OCR.",
+  "version": "1.0",
+  "usesStandbyMode": true,
+  "minMemoryMbytes": 128,
+  "maxMemoryMbytes": 256,
+  "dockerfile": "./Dockerfile",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "title": "Extracted SRT Subtitles",
+      "views": {
+        "overview": {
+          "title": "Overview",
+          "transformation": {
+            "fields": ["videoUrl", "language", "durationSec", "numSegments", "srt", "jobId"]
+          },
+          "display": {
+            "component": "table",
+            "properties": {
+              "videoUrl": { "label": "Video URL", "format": "link" },
+              "language": { "label": "Language", "format": "text" },
+              "durationSec": { "label": "Duration (s)", "format": "number" },
+              "numSegments": { "label": "Segments", "format": "number" },
+              "srt": { "label": "SRT Subtitles", "format": "text" },
+              "jobId": { "label": "Gateway Job ID", "format": "text" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

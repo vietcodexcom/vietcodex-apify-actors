@@ -1,0 +1,37 @@
+{
+  "actorSpecification": 1,
+  "name": "vietnamese-pdf-table-ocr",
+  "title": "Vietnamese PDF Table OCR & Excel Extractor",
+  "description": "Extract structured JSON tables, clean Markdown, and downloadable Excel (.xlsx) files from scanned or digital Vietnamese and multilingual PDFs.",
+  "version": "1.0",
+  "usesStandbyMode": true,
+  "minMemoryMbytes": 128,
+  "maxMemoryMbytes": 256,
+  "dockerfile": "./Dockerfile",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "title": "Extracted PDF Tables",
+      "views": {
+        "overview": {
+          "title": "Overview",
+          "transformation": {
+            "fields": ["pdfUrl", "pages", "tables_markdown", "xlsx_url", "jobId"]
+          },
+          "display": {
+            "component": "table",
+            "properties": {
+              "pdfUrl": { "label": "PDF URL", "format": "link" },
+              "pages": { "label": "Pages", "format": "number" },
+              "tables_markdown": { "label": "Markdown Tables", "format": "text" },
+              "xlsx_url": { "label": "Excel (.xlsx) URL", "format": "link" },
+              "jobId": { "label": "Gateway Job ID", "format": "text" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

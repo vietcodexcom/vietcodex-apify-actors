@@ -1,0 +1,33 @@
+{
+  "title": "Video Hardsub SRT OCR Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "videoUrl": {
+      "title": "Video HTTPS URL",
+      "type": "string",
+      "description": "Public HTTPS URL of the MP4/video file containing burned-in subtitles (must start with https://).",
+      "editor": "textfield",
+      "pattern": "^https://.+",
+      "example": "https://cdn.example.com/clips/sample.mp4"
+    },
+    "language": {
+      "title": "Subtitle Language",
+      "type": "string",
+      "description": "Expected language of the hardcoded subtitles. Leave on 'auto' for automatic detection.",
+      "editor": "select",
+      "enum": ["auto", "zh", "vi", "en"],
+      "enumTitles": ["Auto-detect", "Chinese (zh)", "Vietnamese (vi)", "English (en)"],
+      "default": "auto"
+    },
+    "maxChargeUsd": {
+      "title": "Max Charge Hint (USD)",
+      "type": "number",
+      "description": "Advisory spending budget hint in USD ($0.08 per rounded-up video minute). Also configure Apify Run Max Charge for hard enforcement.",
+      "editor": "number",
+      "minimum": 0.08,
+      "default": 2.0
+    }
+  },
+  "required": ["videoUrl"]
+}

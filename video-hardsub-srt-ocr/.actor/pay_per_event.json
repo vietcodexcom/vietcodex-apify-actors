@@ -1,0 +1,7 @@
+{
+  "video-minute-processed": {
+    "eventTitle": "Video minute processed",
+    "eventDescription": "Charged per rounded-up minute of processed video (minimum 1 minute) only after subtitle extraction succeeds.",
+    "eventPriceUsd": 0.08
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Extracted Vietnamese PDF Tables Output",
+  "description": "Structured JSON tables, Markdown tables, and signed Excel (.xlsx) URLs stored in the default Actor dataset.",
+  "type": "object",
+  "properties": {
+    "overview": {
+      "type": "string",
+      "title": "Overview table",
+      "description": "Overview view of extracted PDF tables, page counts, and Excel download links.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    },
+    "items": {
+      "type": "string",
+      "title": "Full dataset items (JSON)",
+      "description": "Complete JSON array of extracted PDF table records including tables_json and tables_markdown.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

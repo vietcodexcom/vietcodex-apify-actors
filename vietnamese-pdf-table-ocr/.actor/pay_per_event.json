@@ -1,0 +1,7 @@
+{
+  "pdf-page-processed": {
+    "eventTitle": "PDF page processed",
+    "eventDescription": "Charged per PDF page processed (1 to 10 pages per document) only after table extraction succeeds.",
+    "eventPriceUsd": 0.01
+  }
+}

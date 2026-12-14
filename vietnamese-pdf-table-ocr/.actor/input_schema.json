@@ -1,0 +1,30 @@
+{
+  "title": "Vietnamese PDF Table OCR Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "pdfUrl": {
+      "title": "PDF HTTPS URL",
+      "type": "string",
+      "description": "Public HTTPS URL of the PDF file to extract tables from (must start with https://).",
+      "editor": "textfield",
+      "pattern": "^https://.+",
+      "example": "https://cdn.example.com/reports/financial-statement.pdf"
+    },
+    "borderless": {
+      "title": "Borderless Table Mode",
+      "type": "boolean",
+      "description": "Enable layout-aware detection for borderless financial tables and invoices without visible grid lines.",
+      "editor": "checkbox",
+      "default": false
+    },
+    "includeExcelUrl": {
+      "title": "Include Signed Excel (.xlsx) URL",
+      "type": "boolean",
+      "description": "Include an HMAC-signed temporary download URL (xlsx_url) for the generated Excel workbook in the output dataset.",
+      "editor": "checkbox",
+      "default": true
+    }
+  },
+  "required": ["pdfUrl"]
+}

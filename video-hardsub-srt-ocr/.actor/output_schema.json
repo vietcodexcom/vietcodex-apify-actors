@@ -1,0 +1,20 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Extracted Video Hardsub SRT Output",
+  "description": "Structured SRT subtitle extraction output stored in the default Actor dataset.",
+  "type": "object",
+  "properties": {
+    "overview": {
+      "type": "string",
+      "title": "Overview table",
+      "description": "Overview view of extracted SRT subtitles, segment counts, and video duration.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    },
+    "items": {
+      "type": "string",
+      "title": "Full dataset items (JSON)",
+      "description": "Complete JSON array of extracted SRT subtitle records.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
