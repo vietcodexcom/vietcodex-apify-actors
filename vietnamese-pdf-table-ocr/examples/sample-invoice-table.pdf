@@ -1,0 +1,36 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >> endobj
+4 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+5 0 obj << /Length 490 >> stream
+q
+0.8 w
+72 680 450 90 re S
+72 740 m 522 740 l S
+72 710 m 522 710 l S
+252 680 m 252 770 l S
+392 680 m 392 770 l S
+BT /F1 11 Tf 82 750 Td (Item) Tj ET
+BT /F1 11 Tf 262 750 Td (Qty) Tj ET
+BT /F1 11 Tf 402 750 Td (Amount VND) Tj ET
+BT /F1 11 Tf 82 720 Td (PDF Table OCR API) Tj ET
+BT /F1 11 Tf 262 720 Td (100 pages) Tj ET
+BT /F1 11 Tf 402 720 Td (250,000) Tj ET
+BT /F1 11 Tf 82 690 Td (Video Hardsub SRT) Tj ET
+BT /F1 11 Tf 262 690 Td (50 mins) Tj ET
+BT /F1 11 Tf 402 690 Td (500,000) Tj ET
+Q
+endstream endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+851
+%%EOF
