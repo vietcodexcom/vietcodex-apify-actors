@@ -72,7 +72,7 @@ Use an n8n **HTTP Request** node pointing at the Actor's Apify Standby endpoint 
 ```json
 {
   "method": "POST",
-  "url": "https://vietcodex--video-hardsub-srt-ocr.apify.actor/run",
+  "url": "https://buidam92--video-hardsub-srt-ocr.apify.actor/run",
   "authentication": "genericCredentialType",
   "headers": {
     "Authorization": "Bearer YOUR_APIFY_API_TOKEN",
@@ -94,5 +94,5 @@ Use an n8n **HTTP Request** node pointing at the Actor's Apify Standby endpoint 
 
 | Tool / Platform | Use Case | Link |
 | --- | --- | --- |
-| **Vietnamese PDF Table OCR** | Extract scanned/digital Vietnamese PDF tables to JSON, Markdown & Excel | [vietcodex/vietnamese-pdf-table-ocr](https://apify.com/vietcodex/vietnamese-pdf-table-ocr) |
+| **Vietnamese PDF Table OCR** | Extract scanned/digital Vietnamese PDF tables to JSON, Markdown & Excel | [buidam92/vietnamese-pdf-table-ocr](https://apify.com/buidam92/vietnamese-pdf-table-ocr) |
 | **VietCodex Unified API** | Direct REST & MCP gateway for video OCR, PDF tables, audio stems & more | [https://api.vietcodex.com](https://api.vietcodex.com) |
