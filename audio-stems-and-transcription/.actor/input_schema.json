@@ -1,0 +1,48 @@
+{
+  "title": "Audio Stem Separator & Transcriber Input",
+  "description": "Provide a public HTTPS audio URL (MP3, WAV, M4A, FLAC) and select transcribe or separate_stems mode.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "audioUrl": {
+      "title": "Audio URL (HTTPS)",
+      "type": "string",
+      "description": "Public HTTPS URL of the MP3, WAV, M4A, or FLAC audio file (up to 50 MB / 60 min).",
+      "editor": "textfield",
+      "prefill": "https://cdn.example.com/audio/podcast-clip.mp3"
+    },
+    "mode": {
+      "title": "Processing Mode",
+      "type": "string",
+      "description": "Choose 'transcribe' (speech-to-text .srt/.vtt/JSON) or 'separate_stems' (Demucs vocal/instrumental separation).",
+      "default": "transcribe",
+      "enum": ["transcribe", "separate_stems"],
+      "enumTitles": ["Speech-to-Text Transcribe ($0.03/min)", "Demucs Stem Separation ($0.06/min)"],
+      "editor": "select"
+    },
+    "language": {
+      "title": "Language (Transcribe mode)",
+      "type": "string",
+      "description": "Language hint for transcription: auto, vi, zh, en, ja, ko.",
+      "default": "auto",
+      "editor": "textfield"
+    },
+    "outputFormat": {
+      "title": "Output Format (Transcribe mode)",
+      "type": "string",
+      "description": "Format for transcript output.",
+      "default": "srt",
+      "enum": ["srt", "vtt", "text", "json"],
+      "editor": "select"
+    },
+    "stems": {
+      "title": "Stems Mode (Separate Stems mode)",
+      "type": "string",
+      "description": "2stems (vocals + instrumental) or 4stems (vocals, drums, bass, other).",
+      "default": "2stems",
+      "enum": ["2stems", "4stems"],
+      "editor": "select"
+    }
+  },
+  "required": ["audioUrl"]
+}

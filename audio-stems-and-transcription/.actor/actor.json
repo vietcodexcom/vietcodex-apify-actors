@@ -1,0 +1,38 @@
+{
+  "actorSpecification": 1,
+  "name": "audio-stems-and-transcription",
+  "title": "AI Audio Stem Separator (Demucs) & Speech-to-Text Transcriber",
+  "description": "Separate vocals/instrumental/drums/bass stems via Demucs or transcribe multilingual audio into clean text, SRT, VTT, and timestamped JSON via Vietcodex GPU API.",
+  "version": "1.0",
+  "usesStandbyMode": true,
+  "minMemoryMbytes": 128,
+  "maxMemoryMbytes": 256,
+  "dockerfile": "./Dockerfile",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "title": "Audio Stems & Transcript Output",
+      "views": {
+        "overview": {
+          "title": "Overview",
+          "transformation": {
+            "fields": ["audioUrl", "mode", "durationSec", "text", "stemsUrls", "jobId"]
+          },
+          "display": {
+            "component": "table",
+            "properties": {
+              "audioUrl": { "label": "Audio URL", "format": "link" },
+              "mode": { "label": "Mode", "format": "text" },
+              "durationSec": { "label": "Duration (s)", "format": "number" },
+              "text": { "label": "Transcript", "format": "text" },
+              "stemsUrls": { "label": "Stem Download URLs", "format": "object" },
+              "jobId": { "label": "Gateway Job ID", "format": "text" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

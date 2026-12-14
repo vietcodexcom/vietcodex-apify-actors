@@ -1,0 +1,20 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Audio Stems & Transcription Output",
+  "description": "Speech transcript (.srt/.vtt/JSON) or signed Demucs stem download URLs stored in the default Actor dataset.",
+  "type": "object",
+  "properties": {
+    "overview": {
+      "type": "string",
+      "title": "Overview table",
+      "description": "Summary of processed audio URLs, durations, transcripts, and stem URLs.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    },
+    "items": {
+      "type": "string",
+      "title": "Full dataset items (JSON)",
+      "description": "Complete JSON array of audio transcription and stem separation records.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
